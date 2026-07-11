@@ -1,38 +1,66 @@
-# Moonweave Research
+<p align="center">
+  <img width="118" src="https://raw.githubusercontent.com/Moonweave-Research/.github/main/profile/assets/moonweave-research-avatar-512.png" alt="Moonweave Research">
+</p>
 
-<img align="right" width="112" src="https://raw.githubusercontent.com/Moonweave-Research/.github/main/profile/assets/moonweave-research-avatar-512.png" alt="Moonweave Research mark">
+<h1 align="center">Moonweave Research</h1>
 
-Research automation for evidence-backed reading, citation verification, figure workflows, and local knowledge systems.
+<p align="center">
+  <strong>Tools for the everyday craft of research.</strong><br>
+  Reading, references, figures, manuscripts, and knowledge workflows.
+</p>
 
-![Research tools](https://img.shields.io/badge/research_tools-0969da?style=flat-square)
-![Citation checks](https://img.shields.io/badge/citation_checks-8250df?style=flat-square)
-![Zotero workflows](https://img.shields.io/badge/zotero_workflows-1a7f37?style=flat-square)
+<p align="center">
+  <a href="https://github.com/moonweave">Moonweave</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Moonweave-Systems">Systems</a>
+</p>
 
-## Start Here
+---
 
-| Project | Use it when you need |
-| --- | --- |
-| [zotero-reading-flow](https://github.com/Moonweave-Research/zotero-reading-flow) | A Zotero reading dashboard with progress, status, and last-read tracking. |
-| [ref-verify](https://github.com/Moonweave-Research/ref-verify) | Live reference checks with CrossRef, Semantic Scholar, PubMed, and retraction signals. |
-| [groundcheck](https://github.com/Moonweave-Research/groundcheck) | Research skills that ground claims in fetched evidence instead of memory. |
+### Featured projects
 
-## Public Tools
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Moonweave-Research/figure-agent">Figure Agent</a></h3>
+      Create, critique, and refine editable scientific diagrams.
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Moonweave-Research/figops">FigOps</a></h3>
+      Reproducible data, plotting, styling, and figure provenance.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Moonweave-Research/zotero-reading-flow">Zotero Reading Flow</a></h3>
+      Turn a Zotero library into a calm reading dashboard.
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Moonweave-Research/zotero-vocab-flow">Zotero Vocab Flow</a></h3>
+      Review vocabulary candidates directly from PDF annotations.
+    </td>
+  </tr>
+</table>
 
-| Area | Projects |
-| --- | --- |
-| Citation and claim verification | [ref-verify](https://github.com/Moonweave-Research/ref-verify), [groundcheck](https://github.com/Moonweave-Research/groundcheck) |
-| Reading workflow | [zotero-reading-flow](https://github.com/Moonweave-Research/zotero-reading-flow) |
-| Visual knowledge systems | [research-wiki-motion-skill](https://github.com/Moonweave-Research/research-wiki-motion-skill) |
+### More tools
 
-## What Belongs Here
+| Project | For |
+|---|---|
+| **[Ref Verify](https://github.com/Moonweave-Research/ref-verify)** | Reference and citation-support checks. |
+| **[Groundcheck](https://github.com/Moonweave-Research/groundcheck)** | A collection of practical research-agent skills. |
+| **[Research Wiki System](https://github.com/Moonweave-Research/research-wiki-system)** | Experimental local knowledge graph and research workspace. |
 
-- Zotero and literature-review workflows
-- Citation, figure, and claim verification
-- Paper-figure and TikZ tooling
-- Local-first research wiki and semantic graph work
+### What lives here
 
-Agent infrastructure lives in [Moonweave Systems](https://github.com/Moonweave-Systems). Personal utilities stay under [moonweave](https://github.com/moonweave).
+`literature` · `zotero` · `references` · `figures` · `manuscripts` · `research knowledge`
 
-## Design Bias
+<details>
+<summary><strong>한국어 소개</strong></summary>
 
-Research tools should preserve evidence trails. Keep source context visible, make uncertainty inspectable, and verify claims before polishing prose.
+Moonweave Research는 논문 읽기, 참고문헌 확인, 과학 그림 제작, 원고 정리처럼 연구자가 매일 반복하는 일을 조금 더 편안하게 만드는 도구를 개발합니다.
+
+</details>
+
+<p align="center">
+  <sub>Built by <a href="https://github.com/moonweave">Moonweave</a>.</sub>
+</p>
